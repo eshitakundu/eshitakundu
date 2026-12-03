@@ -31,6 +31,7 @@ environment     windows + wsl
 
 ### shipped
 
+- [BLOWUP](https://blowup-magicblock.onrender.com) placed [2nd out of 102 projects](https://x.com/magicblock/status/2128127152495460604) at MagicBlock’s Solana Blitz v10. I co-built the six-player bomb-passing game, led visual design and improved online movement. [Source](https://github.com/luxw-tf/BlowUp-MagicBlock)
 - [TraceIntel](https://traceintel.eshita.dev): audits old token approvals against live chain state
 - [ARIS](https://aris.eshita.dev/): evidence-backed verdicts on developer tools
 - [DevPulse](https://devpulse.eshita.dev): Hacker News pros and cons, every point quoted
@@ -43,9 +44,9 @@ environment     windows + wsl
 
 ### open source
 
-- [amd/gaia](https://github.com/amd/gaia/pulls?q=is%3Apr+author%3Aeshitakundu): MCP fixes in AMD's agent framework: an HTTP transport that follows the spec, connectors that pick up catalog updates, bridge calls that stop when the client hangs up, large tool results passed by handle, and a harness that measures what MCP servers cost in tokens (7 merged)
+- [amd/gaia](https://github.com/amd/gaia/pulls?q=is%3Apr+author%3Aeshitakundu) released my [on-demand MCP tool loader](https://github.com/amd/gaia/pull/8535) in [v0.27.1](https://github.com/amd/gaia/releases/tag/v0.27.1#contributors). It cut first-turn tool token overhead by **86%** in a 15-tool web-profile benchmark. Earlier work covered [large results by handle and token-cost measurement](https://github.com/amd/gaia/releases/tag/v0.27.0#contributors), plus [HTTP transport, connector updates and bridge fixes](https://github.com/amd/gaia/releases/tag/v0.25.4#contributors).
 - [CrossGL/crosstl](https://github.com/CrossGL/crosstl/pulls?q=is%3Apr+author%3Aeshitakundu): WGSL codegen for struct, vector and matrix initializers
-- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch/pulls?q=is%3Apr+author%3Aeshitakundu): tutor-skill lesson counts and fairer quiz answers for the LLM lessons
+- [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch/pulls?q=is%3Apr+author%3Aeshitakundu): tutor-skill lesson counts and fairer quiz answers for the LLM lessons. [Release notes](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.2)
 - [heymrun/heym](https://github.com/heymrun/heym/issues/135): proposed the Python Exec node
 
 </td>
