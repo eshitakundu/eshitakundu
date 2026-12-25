@@ -16,7 +16,7 @@ Agentic AI engineer: LLM agents, MCP servers, and the guardrails and evals aroun
 
 ## `~/open-source`
 
-- **[amd/gaia](https://github.com/amd/gaia/pulls?q=is%3Apr+author%3Aeshitakundu)**: built the [on-demand MCP tool loader](https://github.com/amd/gaia/pull/8535) released in [v0.27.1](https://github.com/amd/gaia/releases/tag/v0.27.1#contributors). It cut first-turn MCP tool tokens by **86%** in a 15-tool web-profile benchmark. Also worked on large tool results, token-cost measurement and the HTTP transport.
+- **[amd/gaia](https://github.com/amd/gaia/pulls?q=is%3Apr+author%3Aeshitakundu+is%3Amerged)** (10+ merged PRs): built the [on-demand MCP tool loader](https://github.com/amd/gaia/pull/8535) released in [v0.27.1](https://github.com/amd/gaia/releases/tag/v0.27.1#contributors). It cut first-turn MCP tool tokens by **86%** in a 15-tool web-profile benchmark. Also worked on large tool results, token-cost measurement, the HTTP transport and [scheduled automations](https://github.com/amd/gaia/pull/11561).
 - **[CrossGL/crosstl](https://github.com/CrossGL/crosstl/pulls?q=is%3Apr+author%3Aeshitakundu)**: WGSL codegen for struct, vector and matrix initializers.
 
 ---
